@@ -19,50 +19,49 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/modjolt/uptime-kuma-status-ping-chart"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/status-ping-chart.jpg" alt="Screenshot: Uptime Kuma with the status-ping-chart mod. Ping charts on your status page." width="100%"></a><br>
-      <strong>Uptime Kuma</strong><br>
-      A status page shows up or down, not slow. Now visitors can open each monitor's response-time chart.<br>
-      <a href="https://github.com/modjolt/uptime-kuma-status-ping-chart"><strong>Get the mod →</strong></a><br>
-      <sub>Verified on 2.5.13 · macOS: no · Linux: not yet · asked for in <a href="https://github.com/louislam/uptime-kuma/issues/637">uptime-kuma#637</a></sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/modjolt/netron-tensor-heatmap"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/tensor-heatmap.jpg" alt="Screenshot: Netron with the tensor-heatmap mod. See your model's weights as a heatmap." width="100%"></a><br>
-      <strong>Netron</strong><br>
-      Weights were only a wall of numbers. Now each tensor gets a colour heatmap with a min/max legend.<br>
-      <a href="https://github.com/modjolt/netron-tensor-heatmap"><strong>Get the mod →</strong></a><br>
-      <sub>Verified on v9.4.0 · macOS: no · Linux: not yet · asked for in <a href="https://github.com/lutzroeder/netron/issues/65">netron#65</a></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/modjolt/cyberchef-zstd"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/zstd.jpg" alt="Screenshot: CyberChef with the zstd mod. Open .zst files right in CyberChef." width="100%"></a><br>
-      <strong>CyberChef</strong><br>
-      Zstandard is everywhere, but CyberChef couldn't read it. Now Zstd Decompress and Compress sit in the Compression category.<br>
-      <a href="https://github.com/modjolt/cyberchef-zstd"><strong>Get the mod →</strong></a><br>
-      <sub>Verified on v11.7.0 · macOS: no · Linux: not yet · asked for in <a href="https://github.com/gchq/CyberChef/issues/1470">CyberChef#1470</a></sub>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://github.com/modjolt/json-server-delay"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/delay.jpg" alt="Screenshot: json-server with the delay mod. Test your front end against a slow API." width="100%"></a><br>
       <strong>json-server</strong><br>
       v1 dropped --delay, so a slow API meant throttling the whole browser. Now one flag delays just the mock API.<br>
       <a href="https://github.com/modjolt/json-server-delay"><strong>Get the mod →</strong></a><br>
       <sub>Verified on v1.0.0-beta.15 · macOS: yes · Linux: verified (VM) · asked for in <a href="https://github.com/typicode/json-server/issues/1545">json-server#1545</a></sub>
     </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/modjolt/excalidraw-dot-grid"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/dot-grid.jpg" alt="Screenshot: Excalidraw with the dot-grid mod. Draw on dot-grid paper." width="100%"></a><br>
+      <strong>Excalidraw</strong><br>
+      <a href="https://github.com/modjolt/excalidraw-dot-grid"><strong>Get the mod →</strong></a><br>
+      <sub>Verified on v0.18.1 · macOS: no · Linux: verified (VM) · asked for in <a href="https://github.com/excalidraw/excalidraw/issues/6773">excalidraw#6773</a></sub>
+    </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/modjolt/swagger-ui-oauth-scopes"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/oauth-scopes.jpg" alt="Screenshot: Swagger UI with the oauth-scopes mod. See the OAuth scopes every endpoint needs." width="100%"></a><br>
-      <strong>Swagger UI</strong><br>
-      Which OAuth scopes does this endpoint need? Now it says so on every operation.<br>
-      <a href="https://github.com/modjolt/swagger-ui-oauth-scopes"><strong>Get the mod →</strong></a><br>
-      <sub>Verified on v5.36.0 · macOS: no · Linux: not yet · asked for in <a href="https://github.com/swagger-api/swagger-ui/issues/5062">swagger-ui#5062</a></sub>
+      <a href="https://github.com/modjolt/revealjs-default-background"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/default-background.jpg" alt="Screenshot: reveal.js with the default-background mod. One background for every slide." width="100%"></a><br>
+      <strong>reveal.js</strong><br>
+      Every slide needed its own background attribute. Now set it once on .slides; a slide's own still wins.<br>
+      <a href="https://github.com/modjolt/revealjs-default-background"><strong>Get the mod →</strong></a><br>
+      <sub>Verified on 6.0.2 · macOS: no · Linux: verified (VM) · asked for in <a href="https://github.com/hakimel/reveal.js/issues/1227">reveal.js#1227</a></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/modjolt/drawdb-crows-foot"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/crows-foot.jpg" alt="Screenshot: drawDB with the crows-foot mod. Draw relationships in crow's foot notation." width="100%"></a><br>
-      <strong>drawDB</strong><br>
-      Relationships showed only 1 and n labels. Now crow's foot notation, from the View menu.<br>
-      <a href="https://github.com/modjolt/drawdb-crows-foot"><strong>Get the mod →</strong></a><br>
-      <sub>Verified on v1.9.0 · macOS: no · Linux: known issue · asked for in <a href="https://github.com/drawdb-io/drawdb/issues/301">drawdb#301</a></sub>
+      <a href="https://github.com/modjolt/playground-custom-data"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/custom-data.jpg" alt="Screenshot: TensorFlow Playground with the custom-data mod. Train it on your own data." width="100%"></a><br>
+      <strong>TensorFlow Playground</strong><br>
+      Only six built-in datasets. Now load your own points from a CSV or JSON file and train on them.<br>
+      <a href="https://github.com/modjolt/playground-custom-data"><strong>Get the mod →</strong></a><br>
+      <sub>Verified on 02469bd · macOS: no · Linux: verified (VM) · asked for in <a href="https://github.com/tensorflow/playground/issues/119">playground#119</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/modjolt/cryptii-base58"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/base58.jpg" alt="Screenshot: cryptii with the base58 mod. Base58 and Base58Check." width="100%"></a><br>
+      <strong>cryptii</strong><br>
+      No Base58 brick. Now encode and decode Base58 (Bitcoin, Flickr, Ripple) with optional Base58Check.<br>
+      <a href="https://github.com/modjolt/cryptii-base58"><strong>Get the mod →</strong></a><br>
+      <sub>Verified on v4.0.11 · macOS: no · Linux: verified (VM) · asked for in <a href="https://github.com/cryptii/cryptii/issues/96">cryptii#96</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/modjolt/cz-cli-hook-first"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/hook-first.jpg" alt="Screenshot: commitizen with the hook-first mod. Pre-commit hook before the prompt." width="100%"></a><br>
+      <strong>commitizen</strong><br>
+      A failing hook threw away your typed message. Now the hook runs first.<br>
+      <a href="https://github.com/modjolt/cz-cli-hook-first"><strong>Get the mod →</strong></a><br>
+      <sub>Verified on v6.1.0 · macOS: yes · Linux: not yet · asked for in <a href="https://github.com/commitizen/cz-cli/issues/604">cz-cli#604</a></sub>
     </td>
   </tr>
 </table>
