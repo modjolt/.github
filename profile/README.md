@@ -26,11 +26,11 @@
       <sub>Verified on 2.5.13 · asked for in <a href="https://github.com/louislam/uptime-kuma/issues/637">uptime-kuma#637</a></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/modjolt/swagger-ui-oauth-scopes"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/oauth-scopes.jpg" alt="Screenshot: Swagger UI with the oauth-scopes mod. See the OAuth scopes every endpoint needs." width="100%"></a><br>
-      <strong>Swagger UI</strong><br>
-      Which OAuth scopes does this endpoint need? Now it says so on every operation.<br>
-      <a href="https://github.com/modjolt/swagger-ui-oauth-scopes"><strong>Get the mod →</strong></a><br>
-      <sub>Verified on v5.36.0 · asked for in <a href="https://github.com/swagger-api/swagger-ui/issues/5062">swagger-ui#5062</a></sub>
+      <a href="https://github.com/modjolt/netron-tensor-heatmap"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/tensor-heatmap.jpg" alt="Screenshot: Netron with the tensor-heatmap mod. See your model's weights as a heatmap." width="100%"></a><br>
+      <strong>Netron</strong><br>
+      Weights were only a wall of numbers. Now each tensor gets a colour heatmap with a min/max legend.<br>
+      <a href="https://github.com/modjolt/netron-tensor-heatmap"><strong>Get the mod →</strong></a><br>
+      <sub>Verified on v9.4.0 · asked for in <a href="https://github.com/lutzroeder/netron/issues/65">netron#65</a></sub>
     </td>
   </tr>
   <tr>
@@ -51,25 +51,25 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/modjolt/swagger-ui-oauth-scopes"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/oauth-scopes.jpg" alt="Screenshot: Swagger UI with the oauth-scopes mod. See the OAuth scopes every endpoint needs." width="100%"></a><br>
+      <strong>Swagger UI</strong><br>
+      Which OAuth scopes does this endpoint need? Now it says so on every operation.<br>
+      <a href="https://github.com/modjolt/swagger-ui-oauth-scopes"><strong>Get the mod →</strong></a><br>
+      <sub>Verified on v5.36.0 · asked for in <a href="https://github.com/swagger-api/swagger-ui/issues/5062">swagger-ui#5062</a></sub>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/modjolt/drawdb-crows-foot"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/crows-foot.jpg" alt="Screenshot: drawDB with the crows-foot mod. Draw relationships in crow's foot notation." width="100%"></a><br>
       <strong>drawDB</strong><br>
       Relationships showed only 1 and n labels. Now crow's foot notation, from the View menu.<br>
       <a href="https://github.com/modjolt/drawdb-crows-foot"><strong>Get the mod →</strong></a><br>
       <sub>Verified on v1.9.0 · asked for in <a href="https://github.com/drawdb-io/drawdb/issues/301">drawdb#301</a></sub>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/modjolt/homer-collapsible-groups"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/collapsible-groups.jpg" alt="Screenshot: Homer with the collapsible-groups mod. Collapse the dashboard groups you don't need." width="100%"></a><br>
-      <strong>Homer</strong><br>
-      Too many groups on one dashboard. Now a click on a title folds it away.<br>
-      <a href="https://github.com/modjolt/homer-collapsible-groups"><strong>Get the mod →</strong></a><br>
-      <sub>Verified on v26.12.1 · asked for in <a href="https://github.com/homer-dashboard/homer/issues/161">homer#161</a></sub>
-    </td>
   </tr>
 </table>
 
 *Real screenshots of each mod running in its app, taken during the mod's verification run.*
 
-**[See all 17 mods for 11 apps ↓](https://github.com/modjolt/modjolt#the-catalog)**
+**[See all 18 mods for 12 apps ↓](https://github.com/modjolt/modjolt#the-catalog)**
 <!-- FEATURED_MODS:END -->
 
 <p align="center"><sub>Each mod answers a real request from that app's community and is verified on the exact app version shown. Official mods are not made or endorsed by the apps' projects; verification is not a security review. Engine: Apache-2.0.</sub></p>
