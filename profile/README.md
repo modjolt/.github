@@ -69,7 +69,7 @@
 
 *Real screenshots of each mod running in its app, taken during the mod's verification run.*
 
-**[See all 25 mods for 17 apps ↓](https://github.com/modjolt/modjolt#the-catalog)**
+**[See all 26 mods for 18 apps ↓](https://github.com/modjolt/modjolt#the-catalog)**
 <!-- FEATURED_MODS:END -->
 
 <p align="center"><sub>Each mod answers a real request from that app's community and is verified on the exact app version shown. Official mods are not made or endorsed by the apps' projects; verification is not a security review. Engine: Apache-2.0.</sub></p>
