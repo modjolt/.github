@@ -42,11 +42,11 @@
       <sub>Verified on v1.9.0 · asked for in <a href="https://github.com/drawdb-io/drawdb/issues/301">drawdb#301</a></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/modjolt/chartdb-table-comments"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/comments-on-diagram.jpg" alt="Screenshot: ChartDB with the comments-on-diagram mod. See table and column comments on the diagram." width="100%"></a><br>
-      <strong>ChartDB</strong><br>
-      Column comments were invisible on the diagram. Now every table shows them.<br>
-      <a href="https://github.com/modjolt/chartdb-table-comments"><strong>Get the mod →</strong></a><br>
-      <sub>Verified on v1.21.0 · asked for in <a href="https://github.com/chartdb/chartdb/issues/186">chartdb#186</a></sub>
+      <a href="https://github.com/modjolt/json-server-delay"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/delay.jpg" alt="Screenshot: json-server with the delay mod. Test your front end against a slow API." width="100%"></a><br>
+      <strong>json-server</strong><br>
+      v1 dropped --delay, so a slow API meant throttling the whole browser. Now one flag delays just the mock API.<br>
+      <a href="https://github.com/modjolt/json-server-delay"><strong>Get the mod →</strong></a><br>
+      <sub>Verified on v1.0.0-beta.15 · asked for in <a href="https://github.com/typicode/json-server/issues/1545">json-server#1545</a></sub>
     </td>
   </tr>
   <tr>
@@ -69,7 +69,7 @@
 
 *Real screenshots of each mod running in its app, taken during the mod's verification run.*
 
-**[See all 15 mods for 10 apps ↓](https://github.com/modjolt/modjolt#the-catalog)**
+**[See all 16 mods for 11 apps ↓](https://github.com/modjolt/modjolt#the-catalog)**
 <!-- FEATURED_MODS:END -->
 
 <p align="center"><sub>Each mod answers a real request from that app's community and is verified on the exact app version shown. Official mods are not made or endorsed by the apps' projects; verification is not a security review. Engine: Apache-2.0.</sub></p>
