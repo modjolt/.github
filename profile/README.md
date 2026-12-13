@@ -34,34 +34,30 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/modjolt/revealjs-default-background"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/default-background.jpg" alt="Screenshot: reveal.js with the default-background mod. One background for every slide." width="100%"></a><br>
-      <strong>reveal.js</strong><br>
-      Every slide needed its own background attribute. Now set it once on .slides; a slide's own still wins.<br>
-      <a href="https://github.com/modjolt/revealjs-default-background"><strong>Get the mod →</strong></a><br>
-      <sub>Verified on 6.0.2 · macOS: no · Linux: verified (VM) · asked for in <a href="https://github.com/hakimel/reveal.js/issues/1227">reveal.js#1227</a></sub>
+      <a href="https://github.com/modjolt/excalidraw-isometric-grid"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/iso-dot-grid.jpg" alt="Screenshot: Excalidraw with the iso-dot-grid mod. Sketch 3D shapes on isometric dot paper." width="100%"></a><br>
+      <strong>Excalidraw</strong><br>
+      <a href="https://github.com/modjolt/excalidraw-isometric-grid"><strong>Get the mod →</strong></a><br>
+      <sub>Verified on v0.18.1 · macOS: no · Linux: verified (VM)</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/modjolt/playground-custom-data"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/custom-data.jpg" alt="Screenshot: TensorFlow Playground with the custom-data mod. Train it on your own data." width="100%"></a><br>
-      <strong>TensorFlow Playground</strong><br>
-      Only six built-in datasets. Now load your own points from a CSV or JSON file and train on them.<br>
-      <a href="https://github.com/modjolt/playground-custom-data"><strong>Get the mod →</strong></a><br>
-      <sub>Verified on 02469bd · macOS: no · Linux: verified (VM) · asked for in <a href="https://github.com/tensorflow/playground/issues/119">playground#119</a></sub>
+      <a href="https://github.com/modjolt/excalidraw-arrowhead-size"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/arrowhead-size.jpg" alt="Screenshot: Excalidraw with the arrowhead-size mod. Make arrowheads smaller or larger, per arrow." width="100%"></a><br>
+      <strong>Excalidraw</strong><br>
+      <a href="https://github.com/modjolt/excalidraw-arrowhead-size"><strong>Get the mod →</strong></a><br>
+      <sub>Verified on v0.18.1 · macOS: no · Linux: verified (VM) · asked for in <a href="https://github.com/excalidraw/excalidraw/issues/6712">excalidraw#6712</a></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/modjolt/cryptii-base58"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/base58.jpg" alt="Screenshot: cryptii with the base58 mod. Base58 and Base58Check." width="100%"></a><br>
-      <strong>cryptii</strong><br>
-      No Base58 brick. Now encode and decode Base58 (Bitcoin, Flickr, Ripple) with optional Base58Check.<br>
-      <a href="https://github.com/modjolt/cryptii-base58"><strong>Get the mod →</strong></a><br>
-      <sub>Verified on v4.0.11 · macOS: no · Linux: verified (VM) · asked for in <a href="https://github.com/cryptii/cryptii/issues/96">cryptii#96</a></sub>
+      <a href="https://github.com/modjolt/excalidraw-paste-table"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/paste-table.jpg" alt="Screenshot: Excalidraw with the paste-table mod. Paste spreadsheet cells as a hand-drawn table." width="100%"></a><br>
+      <strong>Excalidraw</strong><br>
+      <a href="https://github.com/modjolt/excalidraw-paste-table"><strong>Get the mod →</strong></a><br>
+      <sub>Verified on v0.18.1 · macOS: no · Linux: verified (VM) · asked for in <a href="https://github.com/excalidraw/excalidraw/issues/3762">excalidraw#3762</a></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/modjolt/cz-cli-hook-first"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/hook-first.jpg" alt="Screenshot: commitizen with the hook-first mod. Pre-commit hook before the prompt." width="100%"></a><br>
-      <strong>commitizen</strong><br>
-      A failing hook threw away your typed message. Now the hook runs first.<br>
-      <a href="https://github.com/modjolt/cz-cli-hook-first"><strong>Get the mod →</strong></a><br>
-      <sub>Verified on v6.1.0 · macOS: yes · Linux: not yet · asked for in <a href="https://github.com/commitizen/cz-cli/issues/604">cz-cli#604</a></sub>
+      <a href="https://github.com/modjolt/excalidraw-corner-radius"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/corner-roundness.jpg" alt="Screenshot: Excalidraw with the corner-roundness mod. Choose how round each rectangle's corners are." width="100%"></a><br>
+      <strong>Excalidraw</strong><br>
+      <a href="https://github.com/modjolt/excalidraw-corner-radius"><strong>Get the mod →</strong></a><br>
+      <sub>Verified on v0.18.1 · macOS: no · Linux: verified (VM) · asked for in <a href="https://github.com/excalidraw/excalidraw/issues/3600">excalidraw#3600</a></sub>
     </td>
   </tr>
 </table>
