@@ -1,53 +1,58 @@
 <p align="center">
-  <a href="https://github.com/modjolt/modjolt"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/brand/landing/hero.png" alt="ModJolt. Don't rebuild it. Make it yours. Real screenshots of ChartDB, drawDB and Homer with ModJolt mods." width="100%"></a>
+  <a href="https://github.com/modjolt/modjolt"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/brand/landing/hero.png" alt="ModJolt, vibe modding. Make the feature. Keep the change. Real screenshots of Uptime Kuma, Swagger UI and drawDB with ModJolt mods." width="100%"></a>
 </p>
 
-<h3 align="center">Your favorite apps. The features you wish they had.</h3>
-
-<p align="center">ModJolt is <strong>vibe modding</strong> for open-source apps: your AI coding agent writes the change, ModJolt keeps it as a verified mod you can reuse, remix, share and carry to the next release.</p>
+<p align="center"><strong>AI made software easy to change. Keeping those changes is the hard part.</strong><br>ModJolt turns the changes your AI coding agent makes into reusable mods for open-source apps: create them, combine them, share them, and check that they still work after updates.</p>
 
 <p align="center">
-  <a href="https://github.com/modjolt/modjolt#explore-the-mods"><strong>Explore mods</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/modjolt/modjolt#make-your-own"><strong>Create your own</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/modjolt/modjolt#try-a-mod-today">Try one now</a>
+  <a href="https://github.com/modjolt/modjolt#real-requests-working-solutions"><strong>Explore mods</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/modjolt/modjolt#what-would-you-change"><strong>Create your own</strong></a>
 </p>
+
+<h3 align="center">Real requests. Working solutions.</h3>
 
 <!-- FEATURED_MODS:BEGIN -->
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/modjolt/swagger-ui-oauth-scopes"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/oauth-scopes.jpg" alt="Screenshot: Swagger UI with the oauth-scopes mod. See the OAuth scopes every endpoint needs." width="100%"></a><br>
-      <strong>Swagger UI</strong> &nbsp;·&nbsp; <a href="https://github.com/modjolt/swagger-ui-oauth-scopes"><strong>Get the mod →</strong></a><br>
-      <sub>Verified on v5.36.0 · asked for in <a href="https://github.com/swagger-api/swagger-ui/issues/5062">swagger-ui#5062</a></sub>
+      <a href="https://github.com/modjolt/uptime-kuma-status-ping-chart"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/status-ping-chart.jpg" alt="Screenshot: Uptime Kuma with the status-ping-chart mod. Ping charts on your status page." width="100%"></a><br>
+      <strong>Uptime Kuma</strong> &nbsp;·&nbsp; <a href="https://github.com/modjolt/uptime-kuma-status-ping-chart"><strong>Get the mod →</strong></a><br>
+      A status page shows up or down, not slow. Now visitors can open each monitor's response-time chart.<br>
+      <sub>Verified on 2.5.13 · asked for in <a href="https://github.com/louislam/uptime-kuma/issues/637">uptime-kuma#637</a></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/modjolt/chartdb-table-comments"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/comments-on-diagram.jpg" alt="Screenshot: ChartDB with the comments-on-diagram mod. See table and column comments on the diagram." width="100%"></a><br>
-      <strong>ChartDB</strong> &nbsp;·&nbsp; <a href="https://github.com/modjolt/chartdb-table-comments"><strong>Get the mod →</strong></a><br>
-      <sub>Verified on v1.21.0 · asked for in <a href="https://github.com/chartdb/chartdb/issues/186">chartdb#186</a></sub>
+      <a href="https://github.com/modjolt/swagger-ui-oauth-scopes"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/oauth-scopes.jpg" alt="Screenshot: Swagger UI with the oauth-scopes mod. See the OAuth scopes every endpoint needs." width="100%"></a><br>
+      <strong>Swagger UI</strong> &nbsp;·&nbsp; <a href="https://github.com/modjolt/swagger-ui-oauth-scopes"><strong>Get the mod →</strong></a><br>
+      Which OAuth scopes does this endpoint need? Now it says so on every operation.<br>
+      <sub>Verified on v5.36.0 · asked for in <a href="https://github.com/swagger-api/swagger-ui/issues/5062">swagger-ui#5062</a></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/modjolt/drawdb-crows-foot"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/crows-foot.jpg" alt="Screenshot: drawDB with the crows-foot mod. Draw relationships in crow's foot notation." width="100%"></a><br>
       <strong>drawDB</strong> &nbsp;·&nbsp; <a href="https://github.com/modjolt/drawdb-crows-foot"><strong>Get the mod →</strong></a><br>
+      Relationships showed only 1 and n labels. Now crow's foot notation, from the View menu.<br>
       <sub>Verified on v1.9.0 · asked for in <a href="https://github.com/drawdb-io/drawdb/issues/301">drawdb#301</a></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/modjolt/flame-simple-icons"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/simple-icons.jpg" alt="Screenshot: Flame with the simple-icons mod. Brand icons for your apps: type si:github." width="100%"></a><br>
-      <strong>Flame</strong> &nbsp;·&nbsp; <a href="https://github.com/modjolt/flame-simple-icons"><strong>Get the mod →</strong></a><br>
-      <sub>Verified on v2.4.0 · asked for in <a href="https://github.com/pawelmalak/flame/issues/364">flame#364</a></sub>
+      <a href="https://github.com/modjolt/chartdb-table-comments"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/comments-on-diagram.jpg" alt="Screenshot: ChartDB with the comments-on-diagram mod. See table and column comments on the diagram." width="100%"></a><br>
+      <strong>ChartDB</strong> &nbsp;·&nbsp; <a href="https://github.com/modjolt/chartdb-table-comments"><strong>Get the mod →</strong></a><br>
+      Column comments were invisible on the diagram. Now every table shows them.<br>
+      <sub>Verified on v1.21.0 · asked for in <a href="https://github.com/chartdb/chartdb/issues/186">chartdb#186</a></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/modjolt/cyberchef-brotli"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/brotli.jpg" alt="Screenshot: CyberChef with the brotli mod. Compress and decompress Brotli in the browser." width="100%"></a><br>
-      <strong>CyberChef</strong> &nbsp;·&nbsp; <a href="https://github.com/modjolt/cyberchef-brotli"><strong>Get the mod →</strong></a><br>
-      <sub>Verified on v11.7.0 · asked for in <a href="https://github.com/gchq/CyberChef/issues/914">CyberChef#914</a></sub>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://github.com/modjolt/homer-collapsible-groups"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/collapsible-groups.jpg" alt="Screenshot: Homer with the collapsible-groups mod. Collapse the dashboard groups you don't need." width="100%"></a><br>
       <strong>Homer</strong> &nbsp;·&nbsp; <a href="https://github.com/modjolt/homer-collapsible-groups"><strong>Get the mod →</strong></a><br>
+      Too many groups on one dashboard. Now a click on a title folds it away.<br>
       <sub>Verified on v26.12.1 · asked for in <a href="https://github.com/homer-dashboard/homer/issues/161">homer#161</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/modjolt/cyberchef-brotli"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/brotli.jpg" alt="Screenshot: CyberChef with the brotli mod. Compress and decompress Brotli in the browser." width="100%"></a><br>
+      <strong>CyberChef</strong> &nbsp;·&nbsp; <a href="https://github.com/modjolt/cyberchef-brotli"><strong>Get the mod →</strong></a><br>
+      CyberChef had no Brotli operations. Now it decompresses and compresses Brotli.<br>
+      <sub>Verified on v11.7.0 · asked for in <a href="https://github.com/gchq/CyberChef/issues/914">CyberChef#914</a></sub>
     </td>
   </tr>
 </table>
