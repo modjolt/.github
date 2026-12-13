@@ -2,9 +2,11 @@
   <a href="https://github.com/modjolt/modjolt"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/brand/landing/hero.png" alt="ModJolt, vibe modding. Make the feature. Keep the change. Real screenshots of Uptime Kuma, Swagger UI and drawDB with ModJolt mods." width="100%"></a>
 </p>
 
-<p align="center"><strong>AI made software easy to change. Keeping those changes is the hard part.</strong><br>ModJolt turns the changes your AI coding agent makes into reusable mods for open-source apps: create them, combine them, share them, and check that they still work after updates.</p>
+<h3 align="center">Imagine the world of game modding, but for the open-source apps you use every day. Powered by AI.</h3>
 
-<p align="center"><strong>Make it.</strong> Create the feature you want. &nbsp;·&nbsp; <strong>Share it.</strong> The feature, not the whole fork. &nbsp;·&nbsp; <a href="https://github.com/modjolt/modjolt#keep-it"><strong>Keep it.</strong></a> Your apps evolve; your mods can evolve with them.</p>
+<p align="center">Add the features you've always wanted. Install mods made by others. Combine them to make an app uniquely yours.<br>And when the original software evolves, ModJolt helps you keep those customizations working.</p>
+
+<p align="center"><strong>Make it yours</strong> · <strong>Make it shareable</strong> · <a href="https://github.com/modjolt/modjolt#keep-it"><strong>Make it last</strong></a><br>Your AI agent writes the change. ModJolt makes it reusable. Share the feature, not the fork.</p>
 
 <p align="center">
   <a href="https://github.com/modjolt/modjolt#real-requests-working-solutions"><strong>Explore mods</strong></a> &nbsp;·&nbsp;
