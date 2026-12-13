@@ -4,6 +4,8 @@
 
 <p align="center"><strong>AI made software easy to change. Keeping those changes is the hard part.</strong><br>ModJolt turns the changes your AI coding agent makes into reusable mods for open-source apps: create them, combine them, share them, and check that they still work after updates.</p>
 
+<p align="center"><strong>Make it.</strong> Create the feature you want. &nbsp;·&nbsp; <strong>Share it.</strong> The feature, not the whole fork. &nbsp;·&nbsp; <a href="https://github.com/modjolt/modjolt#keep-it"><strong>Keep it.</strong></a> Your apps evolve; your mods can evolve with them.</p>
+
 <p align="center">
   <a href="https://github.com/modjolt/modjolt#real-requests-working-solutions"><strong>Explore mods</strong></a> &nbsp;·&nbsp;
   <a href="https://github.com/modjolt/modjolt#create-your-own"><strong>Create your own</strong></a>
