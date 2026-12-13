@@ -23,14 +23,14 @@
       <strong>Uptime Kuma</strong><br>
       A status page shows up or down, not slow. Now visitors can open each monitor's response-time chart.<br>
       <a href="https://github.com/modjolt/uptime-kuma-status-ping-chart"><strong>Get the mod →</strong></a><br>
-      <sub>Verified on 2.5.13 · asked for in <a href="https://github.com/louislam/uptime-kuma/issues/637">uptime-kuma#637</a></sub>
+      <sub>Verified on 2.5.13 · macOS: no · Linux: not yet · asked for in <a href="https://github.com/louislam/uptime-kuma/issues/637">uptime-kuma#637</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/modjolt/netron-tensor-heatmap"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/tensor-heatmap.jpg" alt="Screenshot: Netron with the tensor-heatmap mod. See your model's weights as a heatmap." width="100%"></a><br>
       <strong>Netron</strong><br>
       Weights were only a wall of numbers. Now each tensor gets a colour heatmap with a min/max legend.<br>
       <a href="https://github.com/modjolt/netron-tensor-heatmap"><strong>Get the mod →</strong></a><br>
-      <sub>Verified on v9.4.0 · asked for in <a href="https://github.com/lutzroeder/netron/issues/65">netron#65</a></sub>
+      <sub>Verified on v9.4.0 · macOS: no · Linux: not yet · asked for in <a href="https://github.com/lutzroeder/netron/issues/65">netron#65</a></sub>
     </td>
   </tr>
   <tr>
@@ -39,14 +39,14 @@
       <strong>CyberChef</strong><br>
       Zstandard is everywhere, but CyberChef couldn't read it. Now Zstd Decompress and Compress sit in the Compression category.<br>
       <a href="https://github.com/modjolt/cyberchef-zstd"><strong>Get the mod →</strong></a><br>
-      <sub>Verified on v11.7.0 · asked for in <a href="https://github.com/gchq/CyberChef/issues/1470">CyberChef#1470</a></sub>
+      <sub>Verified on v11.7.0 · macOS: no · Linux: not yet · asked for in <a href="https://github.com/gchq/CyberChef/issues/1470">CyberChef#1470</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/modjolt/json-server-delay"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/delay.jpg" alt="Screenshot: json-server with the delay mod. Test your front end against a slow API." width="100%"></a><br>
       <strong>json-server</strong><br>
       v1 dropped --delay, so a slow API meant throttling the whole browser. Now one flag delays just the mock API.<br>
       <a href="https://github.com/modjolt/json-server-delay"><strong>Get the mod →</strong></a><br>
-      <sub>Verified on v1.0.0-beta.15 · asked for in <a href="https://github.com/typicode/json-server/issues/1545">json-server#1545</a></sub>
+      <sub>Verified on v1.0.0-beta.15 · macOS: yes · Linux: verified (VM) · asked for in <a href="https://github.com/typicode/json-server/issues/1545">json-server#1545</a></sub>
     </td>
   </tr>
   <tr>
@@ -55,21 +55,21 @@
       <strong>Swagger UI</strong><br>
       Which OAuth scopes does this endpoint need? Now it says so on every operation.<br>
       <a href="https://github.com/modjolt/swagger-ui-oauth-scopes"><strong>Get the mod →</strong></a><br>
-      <sub>Verified on v5.36.0 · asked for in <a href="https://github.com/swagger-api/swagger-ui/issues/5062">swagger-ui#5062</a></sub>
+      <sub>Verified on v5.36.0 · macOS: no · Linux: not yet · asked for in <a href="https://github.com/swagger-api/swagger-ui/issues/5062">swagger-ui#5062</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/modjolt/drawdb-crows-foot"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/crows-foot.jpg" alt="Screenshot: drawDB with the crows-foot mod. Draw relationships in crow's foot notation." width="100%"></a><br>
       <strong>drawDB</strong><br>
       Relationships showed only 1 and n labels. Now crow's foot notation, from the View menu.<br>
       <a href="https://github.com/modjolt/drawdb-crows-foot"><strong>Get the mod →</strong></a><br>
-      <sub>Verified on v1.9.0 · asked for in <a href="https://github.com/drawdb-io/drawdb/issues/301">drawdb#301</a></sub>
+      <sub>Verified on v1.9.0 · macOS: no · Linux: known issue · asked for in <a href="https://github.com/drawdb-io/drawdb/issues/301">drawdb#301</a></sub>
     </td>
   </tr>
 </table>
 
 *Real screenshots of each mod running in its app, taken during the mod's verification run.*
 
-**[See all 30 mods for 22 apps ↓](https://github.com/modjolt/modjolt#the-catalog)**
+**[See all 31 mods for 23 apps ↓](https://github.com/modjolt/modjolt#the-catalog)**
 <!-- FEATURED_MODS:END -->
 
 <p align="center"><sub>Each mod answers a real request from that app's community and is verified on the exact app version shown. Official mods are not made or endorsed by the apps' projects; verification is not a security review. Engine: Apache-2.0.</sub></p>
