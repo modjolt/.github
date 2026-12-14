@@ -38,7 +38,7 @@
       <a href="https://github.com/modjolt/excalidraw-dot-grid"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/dot-grid.jpg" alt="Screenshot: Excalidraw with the dot-grid mod. Draw on dot-grid paper." width="100%"></a><br>
       <strong>Excalidraw</strong><br>
       <a href="https://github.com/modjolt/excalidraw-dot-grid"><strong>Get the mod →</strong></a><br>
-      <sub>Verified on v0.18.1 · macOS: yes (VM) · Linux: verified (VM) · asked for in <a href="https://github.com/excalidraw/excalidraw/issues/6773">excalidraw#6773</a></sub>
+      <sub>Verified on v0.18.1 · macOS: yes (Linux VM) · Linux: verified (VM) · asked for in <a href="https://github.com/excalidraw/excalidraw/issues/6773">excalidraw#6773</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/modjolt/excalidraw-isometric-grid"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/iso-dot-grid.jpg" alt="Screenshot: Excalidraw with the iso-dot-grid mod. Sketch 3D shapes on isometric dot paper." width="100%"></a><br>
@@ -52,20 +52,20 @@
       <a href="https://github.com/modjolt/excalidraw-arrowhead-size"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/arrowhead-size.jpg" alt="Screenshot: Excalidraw with the arrowhead-size mod. Make arrowheads smaller or larger, per arrow." width="100%"></a><br>
       <strong>Excalidraw</strong><br>
       <a href="https://github.com/modjolt/excalidraw-arrowhead-size"><strong>Get the mod →</strong></a><br>
-      <sub>Verified on v0.18.1 · macOS: yes (VM) · Linux: verified (VM) · asked for in <a href="https://github.com/excalidraw/excalidraw/issues/6712">excalidraw#6712</a></sub>
+      <sub>Verified on v0.18.1 · macOS: yes (Linux VM) · Linux: verified (VM) · asked for in <a href="https://github.com/excalidraw/excalidraw/issues/6712">excalidraw#6712</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/modjolt/excalidraw-paste-table"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/catalog/cards/paste-table.jpg" alt="Screenshot: Excalidraw with the paste-table mod. Paste spreadsheet cells as a hand-drawn table." width="100%"></a><br>
       <strong>Excalidraw</strong><br>
       <a href="https://github.com/modjolt/excalidraw-paste-table"><strong>Get the mod →</strong></a><br>
-      <sub>Verified on v0.18.1 · macOS: yes (VM) · Linux: verified (VM) · asked for in <a href="https://github.com/excalidraw/excalidraw/issues/3762">excalidraw#3762</a></sub>
+      <sub>Verified on v0.18.1 · macOS: yes (Linux VM) · Linux: verified (VM) · asked for in <a href="https://github.com/excalidraw/excalidraw/issues/3762">excalidraw#3762</a></sub>
     </td>
   </tr>
 </table>
 
 *Real screenshots of each mod running in its app, taken during the mod's verification run.*
 
-**[See all 33 mods for 24 apps ↓](https://github.com/modjolt/modjolt#the-catalog)**
+**[See all 34 mods for 25 apps ↓](https://github.com/modjolt/modjolt#the-catalog)**
 <!-- FEATURED_MODS:END -->
 
 <p align="center"><sub>Each mod answers a real request from that app's community and is verified on the exact app version shown. Official mods are not made or endorsed by the apps' projects; verification is not a security review. Engine: Apache-2.0.</sub></p>
