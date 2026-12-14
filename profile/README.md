@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/modjolt/modjolt"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/brand/landing/hero.png" alt="ModJolt, vibe modding. Make the feature. Keep the change. Real screenshots of Uptime Kuma, Swagger UI and drawDB with ModJolt mods." width="100%"></a>
+  <a href="https://github.com/modjolt/modjolt"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/brand/landing/launch-hero.png" alt="ModJolt: Make the feature. Keep the change. Real examples: Excalidraw adjustable arrowheads (Mac requires Linux VM), npm-check-updates changelog links, and Uptime Kuma ping charts (Linux only)." width="100%"></a>
 </p>
 
 <h3 align="center">Imagine the world of game modding, but for the open-source apps you use every day. Powered by AI.</h3>
@@ -108,7 +108,7 @@
 
 *Real screenshots of each mod running in its app, taken during the mod's verification run.*
 
-**[See all 34 mods for 25 apps ↓](https://github.com/modjolt/modjolt#the-catalog)**
+**[See all 30 mods for 21 apps ↓](https://github.com/modjolt/modjolt#the-catalog)**
 <!-- FEATURED_MODS:END -->
 
 <p align="center"><sub>Each mod answers a real request from that app's community and is verified on the exact app version shown. Official mods are not made or endorsed by the apps' projects; verification is not a security review. Engine: Apache-2.0.</sub></p>
