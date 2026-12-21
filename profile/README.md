@@ -1,19 +1,34 @@
 <p align="center">
-  <a href="https://github.com/modjolt/modjolt"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/brand/landing/launch-hero.png" alt="ModJolt: Make the feature. Keep the change. Real examples: Excalidraw adjustable arrowheads, npm-check-updates changelog links, and Uptime Kuma ping charts." width="100%"></a>
+  <a href="https://github.com/modjolt/modjolt"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/brand/icon.png" alt="ModJolt logo" width="96"></a>
 </p>
 
-<h3 align="center">Imagine the world of game modding, but for the open-source apps you use every day. Powered by AI.</h3>
+<h1 align="center">ModJolt</h1>
 
-<p align="center">Add the features you've always wanted. Install mods made by others. Combine them to make an app uniquely yours.<br>And when the original software evolves, ModJolt helps you keep those customizations working.</p>
-
-<p align="center"><strong>Make it yours</strong> · <strong>Make it shareable</strong> · <a href="https://github.com/modjolt/modjolt#keep-it"><strong>Make it last</strong></a><br>Your AI agent writes the change. ModJolt makes it reusable. Share the feature, not the fork.</p>
+<p align="center"><strong>Mods for any GitHub repo.</strong><br>
+Describe a feature in Claude Code. ModJolt adds it to the app, tests it, and keeps it working when the app updates.</p>
 
 <p align="center">
-  <a href="https://github.com/modjolt/modjolt#real-requests-working-solutions"><strong>Explore mods</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/modjolt/modjolt#create-your-own"><strong>Create your own</strong></a>
+  <a href="https://github.com/modjolt/modjolt#try-it"><strong>Try it</strong></a> · <a href="https://github.com/modjolt/modjolt#make-your-own"><strong>Make your own</strong></a> · <a href="https://github.com/modjolt/modjolt#how-it-works">How it works</a> · <a href="https://github.com/modjolt/mods">New mods</a> · <a href="https://github.com/modjolt/modjolt/blob/main/docs/CATALOG.md">Catalog</a> · <a href="https://github.com/modjolt/modjolt#help-out">Help out</a>
 </p>
 
-<h3 align="center">Real requests. Working solutions.</h3>
+<p align="center"><a href="https://github.com/modjolt/modjolt#try-it"><img src="https://raw.githubusercontent.com/modjolt/modjolt/main/docs/brand/landing/try-it.gif" alt="30 seconds: HTTPie as it ships says error: unrecognized arguments: --curl. In Claude Code, /modjolt:try finds a ready mod. A ModJolt window asks: Add a feature to httpie? Only you can approve this; Claude cannot click this window. Approve. ModJolt tests it first: 3 tests passed, locked away from your files. The same command now prints curl http://pie.dev/get. The app updates? Your feature comes along." width="100%"></a></p>
+
+### Try it in a minute
+
+In Claude Code:
+
+```text
+/plugin install modjolt --marketplace modjolt/modjolt
+/modjolt:try
+```
+
+Claude fetches HTTPie and adds a ready mod that gives it `--curl`. You approve it in a ModJolt window (Claude cannot click it), its tests run, and you see the same command before and after. Want your own feature? `/modjolt:make "the feature you want" to owner/repo`.
+
+### The requests that never got merged
+
+Features people asked for, often for years, made as mods and tested on the app version shown.
+
+**Newest, in [modjolt/mods](https://github.com/modjolt/mods):** [supervisord that starts programs in priority order](https://github.com/modjolt/mods/tree/main/supervisor-ordered-startup) · [`kubectl get pods --not-ready`](https://github.com/modjolt/mods/tree/main/kubectl-not-ready-pods) · [Codex CLI `@` search that finds git-ignored files](https://github.com/modjolt/mods/tree/main/codex-file-search-ignored) · [Codex CLI questions that wait for your answer](https://github.com/modjolt/mods/tree/main/codex-question-no-timeout)
 
 <!-- FEATURED_MODS:BEGIN -->
 **On a Mac.**
@@ -71,7 +86,7 @@
 
 *Real screenshots of each mod running in its app, taken during the mod's verification run.*
 
-**[See all 40 mods for 28 apps ↓](https://github.com/modjolt/modjolt#the-catalog)**
+**[See all 71 mods for 39 apps ↓](https://github.com/modjolt/modjolt#the-catalog)**
 <!-- FEATURED_MODS:END -->
 
-<p align="center"><sub>Almost every mod answers a real request from that app's community and is verified on the exact app version shown. Official mods are not made or endorsed by the apps' projects; verification is not a security review. Engine: Apache-2.0.</sub></p>
+<p align="center"><sub>ModJolt is open source (Apache-2.0), with no account, no server and no telemetry. Mods are unofficial: not made or endorsed by the apps' projects. Verified means a mod's own tests pass against the real app; it is not a security review.</sub></p>
