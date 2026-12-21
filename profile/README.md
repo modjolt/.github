@@ -28,7 +28,7 @@ Claude fetches HTTPie and adds a ready mod that gives it `--curl`. You approve i
 
 Features people asked for, often for years, made as mods and tested on the app version shown.
 
-**Newest, in [modjolt/mods](https://github.com/modjolt/mods):** [supervisord that starts programs in priority order](https://github.com/modjolt/mods/tree/main/supervisor-ordered-startup) · [`kubectl get pods --not-ready`](https://github.com/modjolt/mods/tree/main/kubectl-not-ready-pods) · [Codex CLI `@` search that finds git-ignored files](https://github.com/modjolt/mods/tree/main/codex-file-search-ignored) · [Codex CLI questions that wait for your answer](https://github.com/modjolt/mods/tree/main/codex-question-no-timeout)
+**Newest, in [modjolt/mods](https://github.com/modjolt/mods):** [sequelize-cli migrations that roll back when they fail](https://github.com/modjolt/mods/tree/main/sequelize-cli-migrate-transaction) · [supervisord that starts programs in priority order](https://github.com/modjolt/mods/tree/main/supervisor-ordered-startup) · [`kubectl get pods --not-ready`](https://github.com/modjolt/mods/tree/main/kubectl-not-ready-pods) · [Codex CLI `@` search that finds git-ignored files](https://github.com/modjolt/mods/tree/main/codex-file-search-ignored)
 
 <!-- FEATURED_MODS:BEGIN -->
 **On a Mac.**
