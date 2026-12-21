@@ -28,7 +28,7 @@ Claude fetches HTTPie and adds a ready mod that gives it `--curl`. You approve i
 
 Features people asked for, often for years, made as mods and tested on the app version shown.
 
-**Newest, in [modjolt/mods](https://github.com/modjolt/mods):** [asdf that uses the best installed match for `python 3.12`](https://github.com/modjolt/mods/tree/main/asdf-best-matching-version) · [sequelize-cli migrations that roll back when they fail](https://github.com/modjolt/mods/tree/main/sequelize-cli-migrate-transaction) · [supervisord that starts programs in priority order](https://github.com/modjolt/mods/tree/main/supervisor-ordered-startup) · [`kubectl get pods --not-ready`](https://github.com/modjolt/mods/tree/main/kubectl-not-ready-pods)
+**Newest, in [modjolt/mods](https://github.com/modjolt/mods):** [`lerna publish --no-verify-working-tree`](https://github.com/modjolt/mods/tree/main/lerna-publish-dirty-tree) · [asdf that uses the best installed match for `python 3.12`](https://github.com/modjolt/mods/tree/main/asdf-best-matching-version) · [sequelize-cli migrations that roll back when they fail](https://github.com/modjolt/mods/tree/main/sequelize-cli-migrate-transaction) · [supervisord that starts programs in priority order](https://github.com/modjolt/mods/tree/main/supervisor-ordered-startup)
 
 <!-- FEATURED_MODS:BEGIN -->
 **On a Mac.**
